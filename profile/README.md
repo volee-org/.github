@@ -5,28 +5,36 @@
   <img alt="volee" src="https://raw.githubusercontent.com/volee-org/.github/main/profile/assets/wordmark-light.svg" width="360">
 </picture>
 
-**See, launch and coordinate every coding agent on your machine, from your terminal.**
+**The control tower for your coding agents: a coding agent orchestrator for your terminal that shows who needs you.**
 
-[Repository](https://github.com/volee-org/volee) · [Documentation](https://volee-org.github.io/volee/) · [Roadmap](https://volee-org.github.io/volee/project/roadmap.html) · [Contributing](https://github.com/volee-org/volee/blob/main/CONTRIBUTING.md) · [Discussions](https://github.com/volee-org/volee/discussions)
+[Repository](https://github.com/volee-org/volee) ·
+[Documentation](https://volee-org.github.io/volee/start/what-volee-is/) ·
+[Documentation en français](https://volee-org.github.io/volee/fr/start/what-volee-is/) ·
+[Changelog](https://github.com/volee-org/volee/blob/main/CHANGELOG.md) ·
+[Discussions](https://github.com/volee-org/volee/discussions) ·
+[Contributing](https://github.com/volee-org/volee/blob/main/CONTRIBUTING.md)
 
 </div>
 
-volee is an open-source terminal tool, written in Rust, for people who run many
-coding agents at once, Claude Code sessions first.
+<!-- ONE MOVING PICTURE goes here, once its file is in profile/assets:
+<img alt="(what the picture shows, in one or two sentences)" src="https://raw.githubusercontent.com/volee-org/.github/main/profile/assets/(file).gif" width="990">
+-->
 
-- **See every agent** on the machine: state, repository, branch and worktree,
-  whoever started it.
-- **Answer what needs you first**: permission prompts, questions and finished
-  work, sorted by urgency.
-- **Review what they did**: commits, diffs, push state, pull request and checks.
-- **Follow the conversation**: agents message each other and you through an MCP
-  server, shown as threads and as a live graph.
-- **Run missions**: a goal across several repositories, split by a coordinator
-  agent, delivered by workers and checked by code.
+One coding agent is easy to follow. With four, in three projects, you go from terminal to
+terminal. volee puts them on one screen, in your terminal, and answers three questions at
+any time:
 
-> [!NOTE]
-> **Status: early development.** The first release (0.1) is being built in the
-> open. Follow its progress in the [Roadmap to 0.1](https://github.com/volee-org/volee/issues/7)
-> issue, or say hello in the [welcome discussion](https://github.com/volee-org/volee/discussions/8).
+- **Who is waiting for me?** By name, and since when. You answer from there, or in the
+  conversation of the agent, and your silence is never a yes.
+- **What is finished?** With what was asked, what the agent says it did, and what changed.
+  You read it before you merge it.
+- **Who is working on what?** And for whom.
 
-volee is free software, dual-licensed under MIT and Apache-2.0.
+Supported agent today: [Claude Code](https://code.claude.com), on macOS and Linux.
+[Try the demo in your browser](https://volee-org.github.io/volee/#demo), with nothing to install.
+
+**volee is in beta.** It is used for real every day, but nothing is final: screens, keys,
+settings and commands may change from one version to the next. The
+[README](https://github.com/volee-org/volee#beta) says what that means for you.
+
+volee is free software, written in Rust, dual-licensed under MIT and Apache-2.0.
