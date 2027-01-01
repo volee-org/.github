@@ -16,9 +16,13 @@
 
 </div>
 
-<!-- ONE MOVING PICTURE goes here, once its file is in profile/assets:
-<img alt="(what the picture shows, in one or two sentences)" src="https://raw.githubusercontent.com/volee-org/.github/main/profile/assets/(file).gif" width="990">
--->
+<div align="center">
+
+<img alt="volee in a terminal: a tree of agents, each on a card. The selection goes up to the card above, then down again to an agent in red that waits for a permission. M opens Messages on its request, and Escape goes back to the tree." src="https://raw.githubusercontent.com/volee-org/.github/main/profile/assets/look-around.gif" width="620">
+
+<sub><code>volee demo</code>, in a terminal. Its agents are invented.</sub>
+
+</div>
 
 One coding agent is easy to follow. With four, in three projects, you go from terminal to
 terminal. volee puts them on one screen, in your terminal, and answers three questions at
