@@ -34,6 +34,20 @@ any time:
   You read it before you merge it.
 - **Who is working on what?** And for whom.
 
+## One work, from a sentence to a merge
+
+<img alt="One work in volee, in seven steps. A sentence is typed in the window new mission, which shows the command it will run, and the agent starts. Its card says what it is doing. It asks to run npm test, and Allow, this time only is sent. Its work is finished: To review says what was asked, what the agent says it did and what volee checked. The change is read file by file. A remark is written on a line and sent as one fix request. The agent corrects, and the work is merged into main." src="https://raw.githubusercontent.com/volee-org/.github/main/profile/assets/story.en.gif" width="854">
+
+<sub>volee 0.34.0, in an invented project. The agent is played from a script: no AI model ran. The band above the screen is not part of volee.</sub>
+
+1. **Launch a work**: `space`, `a`, `w`, then your sentence.
+2. **The agent works**: its card says what it is doing.
+3. **It asks, you answer**: `M`.
+4. **Its work is finished**: `R` opens To review.
+5. **Read the change**: `d`.
+6. **Write a remark on a line**: `c`.
+7. **It corrects, you merge**: `m`, `m` and `y`.
+
 Supported agent today: [Claude Code](https://code.claude.com), on macOS and Linux.
 [Try the demo in your browser](https://volee-org.github.io/volee/#demo), with nothing to install.
 
